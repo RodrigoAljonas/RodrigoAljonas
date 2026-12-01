@@ -3,8 +3,8 @@
 ###
 
 <div data-importer="stats" align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RodrigoAljonas&show_icons=true&theme=dracula&hide_border=false" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodrigoAljonas&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph" />
+   <img src="https://streak-stats.demolab.com/?user=RodrigoAljonas&theme=dracula&hide_border=false" height="150" alt="streak stats" />
+  <img src="https://raw.githubusercontent.com/RodrigoAljonas/RodrigoAljonas/languages-output/languages.svg" height="150" alt="languages graph" />
 </div>
 
 ###
